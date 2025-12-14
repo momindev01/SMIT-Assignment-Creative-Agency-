@@ -1,0 +1,199 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+   /* Header */
+nav{
+    height: 10vh;
+    background-color: #202020;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+h1{
+    text-transform: uppercase;
+    font-size: 28px;
+    font-weight: 700;
+    color: #f39c12;
+    padding-left: 3vh;
+}
+li{
+    display: inline;
+}
+li a{
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: right;
+    padding-right: 2.5vh;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: #f39c12;
+} 
+
+   /* Main */
+   /* HOME */
+.home{
+    height: 100vh;
+    width: 100%;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.two h2{
+    font-weight: 800;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 2vh;
+}
+.container{
+    margin-top: 4vh;
+    display: flex;
+    justify-content: space-around;
+    margin:4vh 0
+}
+.zero{
+   width: 200px;
+   text-align: center;
+   padding: 0 16px; 
+}
+.button{
+    padding: 1.2vh 2vh;
+    color: white;
+    border: 1.5vh;
+    background-color: #f39c12;
+    border-radius: 6px;
+    margin: 2vh;
+    margin-bottom: 7vh;
+}
+.button:hover{
+    color: white;
+    background-color: #e67e22;
+}
+.abc,.def{
+    line-height: 24px;
+    margin-left: 200px;
+    background-color: #202020;
+    width: 400px;
+    border-radius: 10px;
+    padding: 16px 8px;
+    margin-bottom: 16px;
+}
+   /* ABOUT */
+.about{
+    height: 80vh;
+    width: 100%;
+    background-color: #202020;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.about h2{
+    padding-bottom: 2vh;
+    font-size: 5vh;
+}
+.h01{
+    background-color: #f39c12;
+    width:6vh;
+    height: 0.4vh;
+    border-radius: 15%;
+    border: none;
+    margin-bottom: 4vh;
+}
+.achievements h3{
+    margin-bottom: 1vh;
+}
+.achievements p{
+    margin-bottom: 3vh;
+}
+   /* PORTFOLIO */
+.portfolio{
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 90vh;
+    width: 100%;
+    background-color: gray;
+    display: flex;
+    color: white;
+}
+.portfolio h2{
+padding: 1px;
+font-size: 5vh;
+}
+img{
+    border-radius: 10px;
+    width: 40vh;
+    height: 30vh;
+    padding-right: 5vh;
+}
+.h02{
+    background-color: #f39c12;
+    width:6vh;
+    height: 0.4vh;
+    border-radius: 15%;
+    border: none;
+    margin-bottom: 4vh;
+}
+   /* CONTACT */
+.contact{
+    height: 80vh;
+    width: 100%;
+    background-color: #202020;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.h03{
+    background-color: #f39c12;
+    width:6vh;
+    height: 0.4vh;
+    border-radius: 15%;
+    border: none;
+    margin-bottom: 5vh;
+}
+h2{
+    color: white;
+    padding-bottom: 2vh;
+    font-size: 5vh;
+}
+form{
+    border-radius: 15px;
+    padding: 5vh 0 7vh 4.5vh;
+    background-color: rgb(41, 41, 41);
+    width: 40vh;
+    height: 25vh;
+}
+input,textarea{
+    width: 35vh;
+    height: 5vh;
+    background-color: #333;
+    display: flex;
+    border-radius: 5%;
+    border: none;
+    color: white;
+    outline: none;
+}
+.buton{
+    color: white;
+    padding: 1vh 12.75vh;
+    border: 3vh 6vh;
+    background-color: #f39c12;
+    border-radius: 6px;
+    border: none;
+}
+   /* FOOT */
+footer{
+    height: 10vh;
+    width: 100%;
+    background-color: rgb(14, 14, 14);
+}
